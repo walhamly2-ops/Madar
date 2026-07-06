@@ -47,3 +47,92 @@ grid-template-columns:1fr;
 }
 
 }
+/* ========================= */
+/* Resume Card */
+/* ========================= */
+
+.resume-card{
+    margin-top:35px;
+    background:#ffffff;
+    border-radius:18px;
+    padding:35px;
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+}
+
+.resume-card h2{
+    margin:0 0 18px;
+    color:#111827;
+    font-size:28px;
+    font-weight:700;
+}
+
+.resume-card p{
+    color:#6b7280;
+    font-size:17px;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.upload-btn{
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    border-radius:12px;
+    padding:15px 28px;
+    font-size:17px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.upload-btn:hover{
+    background:#1d4ed8;
+}
+
+@media(max-width:900px){
+
+    .resume-card{
+        padding:25px;
+    }
+
+    .resume-card h2{
+        font-size:24px;
+    }
+
+    .upload-btn{
+        width:100%;
+        padding:16px;
+    }
+
+}
+.resume-status{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:25px;
+    margin-top:20px;
+}
+
+.resume-status h3{
+    margin:0;
+    color:#111827;
+    font-size:20px;
+}
+
+.resume-status p{
+    margin-top:8px;
+    color:#6b7280;
+}
+
+@media(max-width:900px){
+
+.resume-status{
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.upload-btn{
+    width:100%;
+}
+
+}

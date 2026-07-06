@@ -1,12 +1,18 @@
 import "./Dashboard.css";
 import DashboardLayout from "../layouts/DashboardLayout";
 import { useAuth } from "../context/AuthContext";
+import ResumeCard from "../components/ResumeCard";
+import ResumeAnalysis from "../components/ResumeAnalysis";
+
 
 function Dashboard() {
 
   const { user } = useAuth();
 
+  
+
   return (
+
     <DashboardLayout>
 
       <h1 className="dashboard-title">
@@ -36,8 +42,15 @@ function Dashboard() {
 
       </div>
 
+      <ResumeCard />
+
+      <ResumeAnalysis />
+
+     
     </DashboardLayout>
+
   );
+
 }
 
 export default Dashboard;

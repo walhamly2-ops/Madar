@@ -1,0 +1,83 @@
+.resume-card{
+
+    margin-top:35px;
+    background:#fff;
+    border-radius:20px;
+    padding:35px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+
+    text-align:right;
+
+}
+
+.resume-card h2{
+
+    margin:0;
+    color:#111827;
+    font-size:28px;
+
+}
+
+.resume-text{
+
+    margin:18px 0 30px;
+    color:#6b7280;
+    font-size:18px;
+
+}
+
+.upload-btn{
+
+    background:#2563eb;
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:16px 34px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    font-weight:700;
+
+    transition:.3s;
+
+}
+
+.upload-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+.resume-note{
+
+    display:block;
+
+    margin-top:20px;
+
+    color:#9ca3af;
+
+    font-size:15px;
+
+}
+
+@media(max-width:900px){
+
+.resume-card{
+
+padding:25px;
+
+}
+
+.upload-btn{
+
+width:100%;
+
+}
+
+}
