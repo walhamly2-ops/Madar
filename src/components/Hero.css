@@ -1,17 +1,16 @@
 .hero{
-    direction:ltr;
+    direction:rtl;
     min-height:100vh;
     display:flex;
     align-items:center;
     justify-content:space-between;
     gap:80px;
-    padding:120px 8%;
+    padding:60px 8% 40px;
     background:#f8fbff;
 }
 
 .hero-content{
     flex:1;
-    direction:rtl;
     text-align:right;
 }
 
@@ -20,7 +19,7 @@
     display:flex;
     justify-content:center;
     align-items:center;
-    direction:rtl;
+    
 }
 
 .hero-brand{
@@ -32,12 +31,14 @@
 }
 
 .hero h1{
-    font-size:64px;
-    line-height:1.3;
+    font-size:52px;
+    line-height:1.2;
     color:#111827;
     margin:0 0 25px;
     font-weight:800;
+    white-space:nowrap;
 }
+
 
 .hero p{
     font-size:22px;
@@ -145,4 +146,11 @@
     font-size:18px;
 }
 
+}
+.hero-content{
+    transform: translateY(-25px);
+}
+
+.hero-preview{
+    transform: translateY(-25px);
 }
