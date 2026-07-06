@@ -1,22 +1,72 @@
-# Roadmap
+# 🗺️ Madar Roadmap
 
-## Sprint 1 ✅ نظام المستخدمين
-- [x] Firebase
-- [x] إنشاء حساب
-- [x] تسجيل الدخول
-- [x] Auth Context
-- [x] Protected Routes
+## Phase 1 — Foundation ✅
 
-## Sprint 2 🚧 إدارة السيرة الذاتية
-- [ ] رفع CV
-- [ ] Firebase Storage
-- [ ] حذف واستبدال الملف
+- [x] Create project
+- [x] Setup React + Vite
+- [x] Setup Firebase
+- [x] Authentication
+- [x] Dashboard
+- [x] Resume Upload
+- [x] Cloudinary Integration
+- [x] Firestore Integration
+- [x] PDF Text Extraction
+- [x] Express Backend
+- [x] OpenAI Integration
+- [x] AI Resume Analysis
 
-## Sprint 3
-- تحليل السيرة بالذكاء الاصطناعي
+---
 
-## Sprint 4
-- الوظائف
+## Phase 2 — Resume Intelligence 🚧
 
-## Sprint 5
-- لوحة التحكم الذكية
+- [ ] Beautiful Resume Analysis UI
+- [ ] Save AI Analysis
+- [ ] ATS Score Card
+- [ ] Skills Cards
+- [ ] Missing Skills Detection
+- [ ] Resume Improvement Generator
+
+---
+
+## Phase 3 — Job Matching
+
+- [ ] Upload Job Description
+- [ ] AI Match Score
+- [ ] Missing Keywords
+- [ ] Suggested Improvements
+
+---
+
+## Phase 4 — Job Search
+
+- [ ] Job Search Engine
+- [ ] Filters
+- [ ] Save Jobs
+- [ ] Apply Tracking
+
+---
+
+## Phase 5 — Automation
+
+- [ ] AI Cover Letter
+- [ ] Resume Customization
+- [ ] Auto Apply
+- [ ] Notifications
+
+---
+
+## Phase 6 — Madar Platform
+
+- [ ] Admin Dashboard
+- [ ] Subscription Plans
+- [ ] Analytics
+- [ ] Public Launch
+
+---
+
+# Current Progress
+
+██████░░░░░░░░░░░░░ 30%
+
+Current Version:
+v0.1
