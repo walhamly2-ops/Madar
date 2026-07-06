@@ -1,0 +1,28 @@
+.footer{
+    background:#0f172a;
+    color:#fff;
+    padding:35px 20px;
+}
+
+.footer-content{
+    max-width:1200px;
+    margin:auto;
+    text-align:center;
+}
+
+.footer h3{
+    margin:0;
+    font-size:28px;
+    font-weight:800;
+}
+
+.footer p{
+    margin:12px 0 8px;
+    color:#cbd5e1;
+    font-size:17px;
+}
+
+.footer span{
+    color:#94a3b8;
+    font-size:15px;
+}
