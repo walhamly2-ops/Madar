@@ -4,6 +4,7 @@ const express = require("express");
 const cors = require("cors");
 
 const analyzeRoutes = require("./routes/analyze");
+const jobsRoutes = require("./routes/jobs");
 
 const app = express();
 
@@ -15,6 +16,7 @@ app.get("/", (req, res) => {
 });
 
 app.use("/api/analyze", analyzeRoutes);
+app.use("/api/jobs", jobsRoutes);
 
 const PORT = 5000;
 

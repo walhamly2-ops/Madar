@@ -7,7 +7,6 @@ export async function saveResume(
   fileURL,
   text
 ) {
-
   try {
 
     await setDoc(
@@ -18,7 +17,11 @@ export async function saveResume(
           fileURL,
           text,
           uploadedAt: new Date().toISOString(),
-          analysis: 0,
+
+          atsScore: null,
+          analysis: null,
+          lastAnalysisAt: null,
+
           status: "uploaded"
         }
       },
@@ -31,5 +34,31 @@ export async function saveResume(
     throw error;
 
   }
+}
 
+export async function saveResumeAnalysis(
+  userId,
+  atsScore,
+  analysis
+) {
+  try {
+
+    await setDoc(
+      doc(db, "users", userId),
+      {
+        resume: {
+          atsScore,
+          analysis,
+          lastAnalysisAt: new Date().toISOString()
+        }
+      },
+      { merge: true }
+    );
+
+  } catch (error) {
+
+    console.error("Error saving analysis:", error);
+    throw error;
+
+  }
 }

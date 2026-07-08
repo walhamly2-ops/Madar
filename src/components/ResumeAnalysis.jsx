@@ -1,9 +1,11 @@
 import { useState } from "react";
+import ReactMarkdown from "react-markdown";
 import { useAuth } from "../context/AuthContext";
 import { getResume } from "../services/getResume";
 import { analyzeResume } from "../services/analyzeResume";
+import { saveResumeAnalysis } from "../services/firestore";
 
-function ResumeAnalysis() {
+function ResumeAnalysis({ setAtsScore }) {
 
   const { user } = useAuth();
 
@@ -35,7 +37,29 @@ function ResumeAnalysis() {
         return;
       }
 
-      setAnalysis(result.analysis);
+      let report = result.analysis;
+
+      let score = 0;
+
+      const match = report.match(/^ATS_SCORE:\s*(\d+)/);
+
+      if (match) {
+
+        score = Number(match[1]);
+
+        setAtsScore(score);
+
+        report = report.replace(/^ATS_SCORE:\s*\d+\s*/, "");
+
+      }
+
+      setAnalysis(report);
+
+      await saveResumeAnalysis(
+        user.uid,
+        score,
+        report
+      );
 
     } catch (error) {
 
@@ -62,21 +86,28 @@ function ResumeAnalysis() {
         onClick={handleAnalyze}
         disabled={loading}
       >
-
         {loading ? "جارٍ التحليل..." : "تحليل السيرة"}
-
       </button>
 
       {analysis && (
 
         <div
           style={{
-            marginTop: 20,
-            whiteSpace: "pre-wrap",
-            lineHeight: 1.8,
+            marginTop: "20px",
+            padding: "20px",
+            background: "#ffffff",
+            borderRadius: "12px",
+            boxShadow: "0 2px 10px rgba(0,0,0,.08)",
+            direction: "rtl",
+            textAlign: "right",
+            lineHeight: "2"
           }}
         >
-          {analysis}
+
+          <ReactMarkdown>
+            {analysis}
+          </ReactMarkdown>
+
         </div>
 
       )}
